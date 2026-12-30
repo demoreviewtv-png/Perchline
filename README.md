@@ -1,9 +1,6 @@
 # Perchline
 A chrome93 XMPP client, designed for a Dell 3310 chromebook, but works on all devices with chrome 93+
 
-# Warnings
-Make sure to edit manifest.json before installing to say "manifest-version: 3" instead of 2.
-
 # How to install
 1.  Download your desired _version_ of perchline (ex. perchline-1.0.zip)
 2.  Un-zip the perchline app.
