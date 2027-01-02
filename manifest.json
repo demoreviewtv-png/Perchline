@@ -1,0 +1,22 @@
+{
+ "manifest_version": 3,
+ "name": "Perchline",
+ "version": "2.4",
+ "minimum_chrome_version": "93",
+ "icons": {
+  "128": "icon.png"
+ },
+ "background": {
+  "service_worker": "background.js"
+ },
+ "permissions": [
+  "storage",
+  "notifications"
+ ],
+ "action": {
+  "default_title": "Open Perchline"
+ },
+ "host_permissions": [
+  "https://*/*"
+ ]
+}
